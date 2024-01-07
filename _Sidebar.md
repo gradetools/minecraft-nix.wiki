@@ -2,7 +2,6 @@
 - [installation](./Installation)
 - [configuration](./Configuration)
     - [switching tracks](./Configuration_SwitchingTracks)
-***
 - contributor's guide
     - [start here](./Contributor_Start)
     - [the workflow](./Contributor_Workflow)
