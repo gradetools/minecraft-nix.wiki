@@ -11,4 +11,4 @@
     - [how does it work?](./Nix_How)
     - [why choose nix?](./Nix_Why)
     - [whats a flake?](./Nix_Flake)
-- all about git (and how it works alongside nix)
+- all about git (and flake setups)
