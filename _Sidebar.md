@@ -1,16 +1,14 @@
 - [welcome!](./Home)
-- [installation](./Installation)
-- [configuration](./Configuration)
-    - [switching tracks](./Configuration_SwitchingTracks)
+    - [about this project](./About)
+    - [installation](./Installation)
+    - [configuration](./Configuration)
 - contributor's guide
     - [start here](./Contributor_Start)
     - [the workflow](./Contributor_Workflow)
     - [continous integration](./Contributor_CI)
-
 - all about nix
-    - what is nix?
-    - how does it work?
-    - why choose nix?
-    - whats a flake?
-
+    - [what is nix?](./Nix_What)
+    - [how does it work?](./Nix_How)
+    - [why choose nix?](./Nix_Why)
+    - [whats a flake?](./Nix_Flake)
 - all about git (and how it works alongside nix)
