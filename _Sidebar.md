@@ -1,11 +1,15 @@
 - [welcome!](./Home)
     - [about this project](./About)
+    - [help!](./Help)
+- sysadmin's guide
     - [installation](./Installation)
     - [configuration](./Configuration)
+    - [maintaining](./Maintaining)
 - contributor's guide
     - [start here](./Contributor_Start)
     - [the workflow](./Contributor_Workflow)
     - [continous integration](./Contributor_CI)
+    - [help, my commits aren't working!](./Contributor_Help)
 - all about nix
     - [what is nix?](./Nix_What)
     - [how does it work?](./Nix_How)
